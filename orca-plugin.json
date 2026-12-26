@@ -1,0 +1,23 @@
+{
+  "manifestVersion": 2,
+  "id": "java-darcula-syntax",
+  "name": "Java Rich Syntax",
+  "version": "1.0.0",
+  "execution": "data",
+  "description": "Java highlighting that tells variables, methods and types apart.",
+  "license": "MIT",
+  "engines": { "orca": ">=1.4.246" },
+  "contributes": {
+    "syntaxes": [
+      {
+        "id": "java",
+        "title": "Java",
+        "scopeName": "source.java",
+        "path": "syntaxes/java.tmLanguage.json",
+        "configuration": "syntaxes/language-configuration.json",
+        "extensions": [".java"]
+      }
+    ]
+  },
+  "capabilities": []
+}
