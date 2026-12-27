@@ -1,12 +1,14 @@
 {
   "manifestVersion": 2,
   "id": "java-darcula-syntax",
-  "name": "Java Rich Syntax",
-  "version": "1.0.0",
+  "name": "Java Rich Syntax + Darcula Calm",
+  "version": "1.1.0",
   "execution": "data",
-  "description": "Java highlighting that tells variables, methods and types apart.",
+  "description": "Java highlighting that tells variables, methods, types and constants apart, with a matching Darcula-style theme.",
   "license": "MIT",
-  "engines": { "orca": ">=1.4.246" },
+  "engines": {
+    "orca": ">=1.4.246"
+  },
   "contributes": {
     "syntaxes": [
       {
@@ -15,7 +17,16 @@
         "scopeName": "source.java",
         "path": "syntaxes/java.tmLanguage.json",
         "configuration": "syntaxes/language-configuration.json",
-        "extensions": [".java"]
+        "extensions": [
+          ".java"
+        ]
+      }
+    ],
+    "themes": [
+      {
+        "id": "darcula-calm",
+        "title": "Darcula Calm",
+        "path": "themes/darcula-calm.json"
       }
     ]
   },
